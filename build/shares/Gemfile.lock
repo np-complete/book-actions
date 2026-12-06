@@ -22,7 +22,7 @@ GEM
       rouge
       rubyzip
       tty-logger
-    rexml (3.4.4)
+    rexml (3.4.5)
     rouge (5.1.0)
       strscan (~> 3.1)
     rubyzip (3.7.1)
