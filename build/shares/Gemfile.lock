@@ -22,11 +22,11 @@ GEM
       rouge
       rubyzip
       tty-logger
-    rexml (3.4.5)
+    rexml (3.4.7)
     rouge (5.1.0)
       strscan (~> 3.1)
     rubyzip (3.7.1)
-    strscan (3.1.8)
+    strscan (3.2.0)
     tty-color (0.6.0)
     tty-logger (0.6.0)
       pastel (~> 0.8)
