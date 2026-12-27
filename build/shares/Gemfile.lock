@@ -2,7 +2,7 @@ GEM
   remote: https://rubygems.org/
   specs:
     base64 (0.3.0)
-    csv (3.3.7)
+    csv (3.4.0)
     image_size (3.6.0)
     logger (1.7.0)
     md2review (1.12.1)
@@ -22,11 +22,11 @@ GEM
       rouge
       rubyzip
       tty-logger
-    rexml (3.4.7)
+    rexml (3.5.3)
     rouge (5.1.0)
       strscan (~> 3.1)
-    rubyzip (3.7.1)
-    strscan (3.2.0)
+    rubyzip (3.9.0)
+    strscan (3.2.1)
     tty-color (0.6.0)
     tty-logger (0.6.0)
       pastel (~> 0.8)
